@@ -1,0 +1,6 @@
+# Variables d'environnement (ne jamais commiter les secrets)
+.env
+config/.env
+
+# Dépendances
+node_modules/
